@@ -1,0 +1,40 @@
+body {
+  margin: 0;
+  line-height: normal;
+}
+
+:root {
+  /* Figma Variables */
+
+  /* Spacing */
+  --Depth-0: 0px;
+  --Depth-025: 1px;
+  --Depth-100: 4px;
+  --Depth-400: 16px;
+  --Depth-800: 32px;
+  --Depth-Negative-100: -4px;
+  --Depth-Negative-200: -8px;
+  --Radius-200: 8px;
+  --Radius-Full: 9999px;
+  --Space-0: 0rem;
+  --Space-100: 0.25rem;
+  --Space-200: 0.5rem;
+  --Space-300: 0.75rem;
+  --Space-400: 1rem;
+  --Space-600: 1.5rem;
+  --Space-800: 2rem;
+
+  /* Color */
+  --Black-100: rgba(12, 12, 13, 0.05);
+  --Black-200: rgba(12, 12, 13, 0.1);
+
+  /* Common Style Variables */
+
+  /* Shadows */
+  --Drop-Shadow-100: 0px 1px 4px var(--Black-100);
+  --Drop-Shadow-500:
+    0px 16px 16px -8px var(--Black-200), 0px 4px 4px -4px var(--Black-100);
+
+  --Drop-Shadow-400: drop-shadow(0px 16px 32px var(--Black-200))
+    drop-shadow(0px 4px 4px var(--Black-100));
+}

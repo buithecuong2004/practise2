@@ -1,0 +1,1683 @@
+.asset-1-1,
+.home {
+  width: 100%;
+  overflow: hidden;
+}
+.home {
+  position: relative;
+  background-color: #f3f3f3;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 1.25rem 0 0;
+  box-sizing: border-box;
+  isolation: isolate;
+  gap: 31.25rem;
+  line-height: normal;
+  letter-spacing: normal;
+}
+.asset-1-1 {
+  height: 19.563rem;
+  position: absolute;
+  margin: 0 !important;
+  top: 40rem;
+  right: 0;
+  left: 0;
+  max-width: 100%;
+  flex-shrink: 0;
+}
+.home-child {
+  position: absolute;
+  margin: 0 !important;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+
+.home-child {
+  width: 100%;
+  height: 40rem;
+  top: 0;
+  right: 0;
+  left: 0;
+  max-width: 100%;
+  overflow: hidden;
+}
+.container,
+.header {
+  display: flex;
+  align-items: center;
+}
+.header {
+  align-self: stretch;
+  filter: var(--Drop-Shadow-400);
+  border-radius: var(--Radius-Full);
+  padding: 0 clamp(1rem, 5%, 7.062rem);
+  z-index: 3;
+  flex-shrink: 0;
+  text-align: left;
+  font-size: 1rem;
+  color: #fff;
+  font-family: "Reddit Sans";
+}
+.container {
+  gap: 8.437rem;
+}
+.logo-2-icon {
+  width: 9.094rem;
+  position: relative;
+  max-height: 100%;
+  object-fit: cover;
+}
+.list-item,
+.menu {
+  display: flex;
+  align-items: center;
+}
+.menu {
+  gap: 1.25rem;
+}
+.list-item {
+  justify-content: center;
+  padding: 1.25rem var(--Space-100);
+  border-bottom: 3px solid transparent;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease;
+}
+.list-item:hover {
+  border-bottom: 3px solid #fff;
+  cursor: pointer;
+}
+.about {
+  position: relative;
+  line-height: 1.5rem;
+  font-weight: 600;
+}
+.list-item2,
+.ngn-ng {
+  display: flex;
+  align-items: center;
+}
+
+.ngn-ng {
+  gap: var(--Space-200);
+}
+.globe-03-icon {
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+  background-color: transparent;
+  height: 1.5rem;
+  width: 1.5rem;
+  position: relative;
+}
+.inner-navigation,
+.inner-navigation-parent {
+  align-self: stretch;
+  display: flex;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+.inner-navigation-parent {
+  height: 237.063rem;
+  flex-direction: column;
+  align-items: flex-end;
+  padding: 0 0 22.212rem;
+  gap: 0.125rem;
+  max-width: 100%;
+  text-align: left;
+  font-size: 0.875rem;
+  color: #fff;
+  font-family: "Reddit Sans";
+}
+.inner-navigation {
+  height: 3.375rem;
+  align-items: flex-start;
+  justify-content: flex-end;
+  padding: 0 40rem 1.375rem;
+}
+.navigation-controls {
+  align-self: stretch;
+  flex: 1;
+  border-radius: 24px;
+  background-color: rgba(0, 0, 0, 0.7);
+  overflow-x: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.25rem;
+  gap: 0.25rem;
+}
+.lineararrow-left-icon {
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+  background-color: transparent;
+  height: 1.5rem;
+  width: 1.5rem;
+  position: relative;
+  flex-shrink: 0;
+}
+.div {
+  position: relative;
+  letter-spacing: 0.5px;
+}
+.span {
+  font-weight: 600;
+}
+.capitaone-loyalty-membership-wrapper {
+  align-self: stretch;
+  padding: 0 0 1.875rem;
+  box-sizing: border-box;
+  flex-shrink: 0;
+}
+.capitaone-loyalty-membership,
+.capitaone-loyalty-membership-wrapper,
+.container2 {
+  display: flex;
+  align-items: flex-start;
+  max-width: 100%;
+}
+.capitaone-loyalty-membership {
+  flex: 1;
+  padding: 3rem 7.062rem;
+  box-sizing: border-box;
+  justify-content: center;
+}
+.container2 {
+  gap: 1.5rem;
+}
+.capitaone-loyalty-membership-p-parent,
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.content {
+  width: 52.875rem;
+  padding: 0;
+  box-sizing: border-box;
+  gap: 1.5rem;
+  max-width: 100%;
+  text-align: left;
+  font-size: 2rem;
+  color: #382c25;
+  font-family: "Reddit Sans";
+}
+.capitaone-loyalty-membership-p-parent {
+  align-self: stretch;
+  gap: var(--Space-100);
+}
+.capitaone-loyalty-membership2 {
+  margin: 0;
+  align-self: stretch;
+  position: relative;
+  font-size: inherit;
+  line-height: 2.875rem;
+  font-weight: 700;
+  font-family: inherit;
+}
+.built-on-trust-parent {
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  gap: var(--Space-100);
+  font-size: 1.125rem;
+}
+.built-on-trust {
+  position: relative;
+  line-height: 2rem;
+  font-weight: 600;
+}
+.img {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.25rem;
+  max-width: 100%;
+}
+.asset-24x-1 {
+  width: 20.625rem;
+  position: relative;
+  max-height: 100%;
+  object-fit: cover;
+  max-width: 100%;
+}
+.asset-24x-3-parent {
+  width: 15.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+}
+.asset-24x-3,
+.asset-24x-4 {
+  align-self: stretch;
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+  object-fit: cover;
+}
+.asset-24x-3 {
+  height: 7.625rem;
+  flex-shrink: 0;
+}
+.asset-24x-4 {
+  max-height: 100%;
+}
+.premium-membership-privileges-wrapper {
+  align-self: stretch;
+  display: flex;
+  align-items: flex-start;
+  padding: 0 0 1.875rem;
+  box-sizing: border-box;
+  max-width: 100%;
+  flex-shrink: 0;
+  text-align: center;
+  font-size: 2rem;
+  color: #382c25;
+  font-family: "Reddit Sans";
+}
+.premium-membership-privileges {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 7.062rem 3rem;
+  box-sizing: border-box;
+  gap: 5rem;
+  max-width: 100%;
+}
+.discount-info-parent {
+  align-self: stretch;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 1.5rem;
+  text-align: center;
+  font-size: 1.125rem;
+  color: #382c25;
+  font-family: "Reddit Sans";
+}
+.discount-info {
+  flex: 1;
+  border-radius: 12px;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4rem 1.5rem 2.5rem;
+  box-sizing: border-box;
+  position: relative;
+  isolation: isolate;
+  gap: var(--Space-200);
+  min-width: 17.063rem;
+}
+.special-discounts-on {
+  align-self: stretch;
+  position: relative;
+  line-height: 1.625rem;
+  font-weight: 600;
+  z-index: 0;
+  flex-shrink: 0;
+}
+.enjoy-attractive-discounts {
+  align-self: stretch;
+  position: relative;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  z-index: 1;
+  flex-shrink: 0;
+}
+.gift-1-icon {
+  width: 5.625rem;
+  margin: 0 !important;
+  position: absolute;
+  top: calc(50% - 158px);
+  left: calc(50% - 45px);
+  border-radius: var(--Radius-Full);
+  max-height: 100%;
+  z-index: 2;
+  flex-shrink: 0;
+}
+.discount-info2 {
+  align-self: stretch;
+  flex: 1;
+  border-radius: 12px;
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4rem 1.5rem 2.5rem;
+  box-sizing: border-box;
+  position: relative;
+  isolation: isolate;
+  gap: var(--Space-200);
+  min-width: 17.063rem;
+}
+.gift-1-icon2 {
+  width: 5.625rem;
+  margin: 0 !important;
+  position: absolute;
+  top: calc(50% - 163px);
+  left: calc(50% - 45px);
+  border-radius: var(--Radius-Full);
+  max-height: 100%;
+  z-index: 2;
+  flex-shrink: 0;
+}
+.membership-tiers-privileges-wrapper {
+  align-self: stretch;
+  height: 33.719rem;
+  display: flex;
+  align-items: flex-start;
+  padding: 0 0 0.843rem;
+  box-sizing: border-box;
+  max-width: 100%;
+  flex-shrink: 0;
+  text-align: left;
+  font-size: 2rem;
+  color: #cdb9a4;
+  font-family: "Reddit Sans";
+}
+.membership-tiers-privileges {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  position: relative;
+  isolation: isolate;
+  max-width: 100%;
+}
+.membership-tiers-privileges-child {
+  width:100%;
+  height: 15.313rem;
+  margin: 0 !important;
+  position: absolute;
+  top: 0;
+  left: 0;
+  object-fit: cover;
+  z-index: 0;
+}
+.slider-card,
+.title-button {
+  display: flex;
+  align-items: center;
+}
+.slider-card {
+  width: 100%;
+  flex-direction: column;
+  padding: 2.5rem 7.062rem 3rem;
+  box-sizing: border-box;
+  gap: 2rem;
+  max-width: 100%;
+  z-index: 1;
+}
+.title-button {
+  align-self: stretch;
+  row-gap: 20px;
+}
+.membership-tiers2 {
+  margin: 0;
+  flex: 1;
+  position: relative;
+  font-size: inherit;
+  line-height: 2.875rem;
+  font-weight: 700;
+  font-family: inherit;
+  display: inline-block;
+  min-width: 21.938rem;
+}
+.button {
+  cursor: pointer;
+  border: 1px solid #cdb9a4;
+  padding: var(--Space-300) var(--Space-400);
+  background-color: transparent;
+  border-radius: var(--Radius-200);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.button:hover {
+  background-color: #cdb9a4;
+  cursor: pointer;
+  transition: color 0.2s ease-in-out;
+}
+
+.button:hover>div {
+    color: #333;
+}
+
+.terms-and-conditions {
+  position: relative;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  font-weight: 600;
+  font-family: "Reddit Sans";
+  color: #cdb9a4;
+  text-align: left;
+}
+.card-1,
+.card-list {
+  display: flex;
+  max-width: 100%;
+}
+.card-list {
+  align-self: stretch;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  isolation: isolate;
+  gap: 1.5rem;
+  text-align: left;
+  font-size: 1rem;
+  color: #382c25;
+  font-family: "Reddit Sans";
+}
+.card {
+  display: flex;
+  align-self: stretch;
+  overflow: hidden;
+  position: relative;
+  z-index: 0;
+}
+.card-track {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+  transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  will-change: transform;
+}
+.card-1 {
+  flex-shrink: 0;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--Space-400);
+  width: 22.75rem;
+  min-width: 22.75rem;
+  box-sizing: border-box;
+}
+.asset-44x-1 {
+  width: 100%;
+  max-width: 22.75rem;
+  position: relative;
+  max-height: 100%;
+  object-fit: cover;
+}
+.conditions-accumulated-value-container {
+  align-self: stretch;
+  position: relative;
+  line-height: 1.5rem;
+}
+.dot {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  align-content: center;
+  gap: 0.5rem;
+  z-index: 1;
+  flex-shrink: 0;
+}
+.div2 {
+  height: 0.375rem;
+  width: 1rem;
+  position: relative;
+}
+.child {
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  border-radius: 999px;
+  background-color: #382c25;
+}
+.icon {
+  height: 0.375rem;
+  width: 0.375rem;
+  position: relative;
+}
+.slider-btn {
+  position: absolute;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 50%;
+  border: 2px solid #cdb9a4;
+  background-color: rgba(255,255,255,0.9);
+  color: #382c25;
+  font-size: 1.25rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 10;
+  transition: background-color 0.2s, opacity 0.2s;
+  top: 50%;
+  transform: translateY(-50%);
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+.slider-btn:hover {
+  background-color: #cdb9a4;
+  color: #fff;
+}
+.slider-btn:disabled {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+.prev-icon {
+  left: 0;
+}
+.next-icon {
+  right: 0;
+}
+.registration-container-wrapper {
+  align-self: stretch;
+  display: flex;
+  align-items: flex-start;
+  padding: 0 0 1.343rem;
+  box-sizing: border-box;
+  max-width: 100%;
+  flex-shrink: 0;
+  text-align: center;
+  font-size: 2rem;
+  color: #382c25;
+  font-family: "Reddit Sans";
+}
+.registration-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 7.062rem 3rem;
+  box-sizing: border-box;
+  gap: 2rem;
+  max-width: 100%;
+}
+.step-1 {
+  align-self: stretch;
+  height: 34.5rem;
+  box-shadow: var(--Drop-Shadow-100);
+  border-radius: 12px;
+  background-color: #fff;
+  padding: 2.5rem var(--Space-800) 0;
+  box-sizing: border-box;
+  gap: 1.5rem;
+}
+.frame-parent,
+.step-1,
+.step-parent {
+  display: flex;
+  align-items: flex-start;
+}
+.frame-parent {
+  flex: 0.9696;
+  flex-direction: column;
+  padding: 0 1rem 0 0;
+  gap: var(--Space-600);
+  text-align: center;
+  font-size: 0.875rem;
+  color: #382c25;
+  font-family: "Reddit Sans";
+}
+.step-parent {
+  align-self: stretch;
+  gap: var(--Space-400);
+}
+.step,
+.step-content {
+  border-radius: var(--Radius-Full);
+  display: flex;
+  align-items: center;
+}
+.step {
+  height: 4.25rem;
+  width: 4.25rem;
+  border: 1px solid #f2f2f1;
+  box-sizing: border-box;
+  padding: 0.25rem;
+  border-radius: var(--Radius-Full);
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.step-content {
+  height: 3.75rem;
+  width: 3.75rem;
+  background-color: #e8e8e6;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  isolation: isolate;
+}
+
+/* Hover toàn bộ item */
+.step-item {
+  cursor: pointer;
+}
+
+/* Hover effect */
+.step-item:hover .step-content {
+  transform: scale(1.05);
+  transition: 0.3s;
+}
+
+.step-text {
+  flex: 1;
+  position: relative;
+  font-size: 1.125rem;
+  line-height: 1.625rem;
+  text-align: left;
+}
+.step-text.active {
+  align-self: stretch;
+  position: relative;
+  line-height: 1.625rem;
+  font-weight: 600;
+}
+.step-content.active {
+  background-color: #cdb9a4;
+}
+.step.active {
+    border: 1px solid #cdb9a4;
+}
+.step2 {
+  align-self: stretch;
+  position: relative;
+  line-height: 1.125rem;
+  z-index: 0;
+  flex-shrink: 0;
+}
+.step-content-child {
+  width: 0.063rem;
+  height: 3.813rem;
+  position: absolute;
+  margin: 0 !important;
+  top: 3.969rem;
+  left: calc(50% - 0.5px);
+  border-right: 1px solid #e8e8e6;
+  box-sizing: border-box;
+  z-index: 2;
+  flex-shrink: 0;
+}
+.download-the-app-for-free-by-s-parent {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.75rem;
+  text-align: left;
+  font-size: 1.125rem;
+}
+.download-the-app {
+  align-self: stretch;
+  position: relative;
+  line-height: 1.625rem;
+}
+.app-icons {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+.image-2-parent {
+  border-radius: 8px;
+  background-color: #fff;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  gap: var(--Space-200);
+}
+.appstore-1-icon,
+.image-2-icon {
+  position: relative;
+  max-height: 100%;
+}
+.image-2-icon {
+  width: 3.438rem;
+  object-fit: cover;
+}
+.appstore-1-icon {
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+  background-color: transparent;
+  width: 5.875rem;
+}
+.image-2-group {
+  border-radius: 8px;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  gap: var(--Space-200);
+}
+.chplay-1-icon {
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+  background-color: transparent;
+  width: 5.813rem;
+  position: relative;
+  max-height: 100%;
+}
+.step-containers {
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  gap: var(--Space-400);
+}
+.nested-steps,
+.step3 {
+  border-radius: var(--Radius-Full);
+  display: flex;
+  align-items: center;
+}
+.step:hover,
+.step3:hover {
+  opacity: 0.8;
+  transform: scale(1.05);
+}
+.step.active .step-content {
+  background-color: #cdb9a4 !important;
+}
+.step.active .step2,
+.step.active .number-separators,
+.step3.active .step2,
+.step3.active .number-separators {
+  font-weight: 700 !important;
+}
+.step3 {
+  height: 4.25rem;
+  width: 4.25rem;
+  border: 1px solid #e8e8e6;
+  box-sizing: border-box;
+  padding: 0.25rem;
+  border-radius: var(--Radius-Full);
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.step3.active .nested-steps {
+  background-color: #cdb9a4 !important;
+}
+.number-separators {
+  margin: 0;
+  align-self: stretch;
+  position: relative;
+  font-size: 1.5rem;
+  line-height: 1.5rem;
+  font-weight: 600;
+  font-family: inherit;
+  z-index: 1;
+  flex-shrink: 0;
+}
+.nested-steps-child {
+  width: 0.063rem;
+  height: 1.563rem;
+  position: absolute;
+  margin: 0 !important;
+  top: 3.969rem;
+  left: calc(50% - 0.5px);
+  border-right: 1px solid #e8e8e6;
+  box-sizing: border-box;
+  z-index: 2;
+  flex-shrink: 0;
+}
+.sign-up-using {
+  flex: 1;
+  position: relative;
+  font-size: 1.125rem;
+  line-height: 1.625rem;
+  text-align: left;
+}
+.frame-inner {
+  width: 0.063rem;
+  height: 1.563rem;
+  position: absolute;
+  margin: 0 !important;
+  top: 3.969rem;
+  left: calc(50% - 0.5px);
+  border-right: 1px solid #e8e8e6;
+  box-sizing: border-box;
+  display: none;
+  z-index: 2;
+  flex-shrink: 0;
+}
+.frame-group {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  isolation: isolate;
+  gap: var(--Space-400);
+  text-align: left;
+  font-size: 1.125rem;
+  color: #382c25;
+  font-family: "Reddit Sans";
+}
+.frame-icon {
+  height: 34.5rem;
+  width: 71.25rem;
+  position: absolute;
+  margin: 0 !important;
+  top: -2.5rem;
+  right: -2rem;
+  object-fit: cover;
+  z-index: 0;
+  flex-shrink: 0;
+}
+.iphone-14-1 {
+  height: 28.994rem;
+  width: 14.35rem;
+  position: relative;
+  box-shadow: var(--Drop-Shadow-500);
+  z-index: 1;
+  flex-shrink: 0;
+}
+.screen-to-update {
+  position: absolute;
+  top: calc(50% - 222.85px);
+  left: calc(50% - 102.5px);
+  border-radius: 15.2px;
+  width: 12.838rem;
+  height: 27.8rem;
+  overflow: hidden;
+}
+.blue-icon,
+.placeholder-icon {
+  position: absolute;
+  object-fit: cover;
+}
+.placeholder-icon {
+  top: calc(50% - 222.2px);
+  left: calc(50% - 102.4px);
+  width: 12.806rem;
+  height: 27.731rem;
+}
+.blue-icon {
+  height: 100%;
+  width: 100%;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  max-width: 100%;
+  overflow: hidden;
+  max-height: 100%;
+}
+.scan {
+  display: none;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--Space-400);
+  z-index: 2;
+  flex-shrink: 0;
+}
+.image-2-container {
+  align-self: stretch;
+  border-radius: 12px;
+  background-color: #fff;
+  border: 1px solid #cdb9a4;
+  display: flex;
+  align-items: center;
+  padding: var(--Space-200);
+  gap: var(--Space-300);
+}
+.image-2-icon3 {
+  width: 4rem;
+  position: relative;
+  max-height: 100%;
+  object-fit: cover;
+}
+.scan-to-download {
+  position: relative;
+  line-height: 1.625rem;
+  font-weight: 600;
+}
+.frame-container {
+  width: 88.313rem;
+  min-height: 30rem;
+  height: auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  padding: 0 0 0.631rem;
+  box-sizing: border-box;
+  gap: 1.25rem;
+  max-width: 100%;
+  flex-shrink: 0;
+}
+.frequently-asked-questions-wrapper {
+  align-self: stretch;
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  max-width: 100%;
+  text-align: left;
+  font-size: 2rem;
+  color: #382c25;
+  font-family: "Reddit Sans";
+  overflow: hidden;
+}
+.faq-list,
+.frequently-asked-questions {
+  flex-direction: column;
+  align-items: flex-start;
+}
+.frequently-asked-questions {
+  align-self: stretch;
+  display: flex;
+  gap: var(--Space-800);
+  flex-shrink: 0;
+}
+.faq-list {
+  box-shadow: var(--Drop-Shadow-100);
+  border-radius: 12px;
+  background-color: #fff;
+  padding: var(--Space-100) var(--Space-600);
+  font-size: 1.125rem;
+}
+.faq,
+.faq-list,
+.list {
+  align-self: stretch;
+  display: flex;
+  width: 41rem;
+}
+.faq {
+  flex-direction: column;
+  align-items: flex-start;
+  padding: var(--Space-400) 0;
+  gap: 0.687rem;
+}
+.list {
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+.what-is-capitaone {
+  flex: 1;
+  position: relative;
+  line-height: 1.625rem;
+  font-weight: 600;
+}
+.minus-icon {
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+  background-color: transparent;
+  width: 1.5rem;
+  position: relative;
+  max-height: 100%;
+}
+.capitaone-is-designed {
+  align-self: stretch;
+  position: relative;
+  font-size: 1rem;
+  line-height: 1.5rem;
+  width: 41rem;
+}
+.list-headers {
+  align-self: stretch;
+  height: 0.063rem;
+  position: relative;
+  border-top: 1px solid #e8e8e6;
+  box-sizing: border-box;
+}
+.faq2,
+.frame-button {
+  display: flex;
+  flex-direction: column;
+}
+.faq2 {
+  align-self: stretch;
+  align-items: flex-start;
+  padding: var(--Space-400) 0;
+}
+.cubes-dice-with-acronym-faq-fr-icon {
+  width: 43rem;
+}
+.frame-button {
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+  background-color: #8e877b;
+  box-shadow: var(--Drop-Shadow-500);
+  border-radius: 8px 0 0 8px;
+  border-top: 1.5px solid #cdb9a4;
+  border-bottom: 1.5px solid #cdb9a4;
+  border-left: 1.5px solid #cdb9a4;
+  overflow: hidden;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.frame-child2 {
+  width: 1.25rem;
+  height: 6rem;
+}
+.frame-child3 {
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+  background-color: transparent;
+  width: 2.75rem;
+  height: 1.5rem;
+}
+.new {
+  align-self: stretch;
+  background-color: #382c25;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 2.5rem 7.062rem 4rem;
+  box-sizing: border-box;
+  position: relative;
+  isolation: isolate;
+  gap: 2rem;
+  max-width: 100%;
+  flex-shrink: 0;
+  text-align: left;
+  font-size: 2rem;
+  color: #cdb9a4;
+  font-family: "Reddit Sans";
+}
+.new-child {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  margin: 0 !important;
+  top: -0.006rem;
+  right: 0;
+  object-fit: cover;
+  z-index: 0;
+  flex-shrink: 0;
+}
+.title-button2 {
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  z-index: 1;
+  flex-shrink: 0;
+}
+.news2 {
+  margin: 0;
+  flex: 1;
+  position: relative;
+  font-size: inherit;
+  line-height: 2.875rem;
+  font-weight: 700;
+  font-family: inherit;
+}
+.new-content,
+.new2 {
+  display: flex;
+  align-items: flex-start;
+}
+.new-content {
+  align-self: stretch;
+  gap: 1.5rem;
+  max-width: 100%;
+  z-index: 2;
+  flex-shrink: 0;
+}
+.new2 {
+  display: flex;
+  width: 43.875rem;
+  flex-direction: column;
+  gap: var(--Space-400);
+  text-align: left;
+  font-size: 1.125rem;
+  color: #fff;
+  font-family: "Reddit Sans";
+}
+.new-item {
+  align-self: stretch;
+  height: 21.875rem;
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+.title-container,
+.title-content {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+.title-content {
+  gap: var(--Space-400);
+}
+.title-container {
+  gap: 0.5rem;
+}
+.capitaland-development-cld,
+.capitaland-development-ends {
+  align-self: stretch;
+  position: relative;
+  display: -webkit-inline-box;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  -webkit-box-orient: vertical;
+}
+.capitaland-development-ends {
+  line-height: 1.625rem;
+  font-weight: 600;
+  -webkit-line-clamp: 2;
+}
+.capitaland-development-cld {
+  font-size: 1rem;
+  line-height: 1.5rem;
+  -webkit-line-clamp: 3;
+}
+.time {
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.875rem;
+  color: #cdb9a4;
+}
+.capitaone {
+  position: relative;
+  line-height: 1.313rem;
+  font-weight: 600;
+}
+.time-divider {
+  height: 0.938rem;
+  width: 0.063rem;
+  position: relative;
+  border-right: 1px solid #e8e8e6;
+  box-sizing: border-box;
+}
+.jun-2025 {
+  position: relative;
+  line-height: 1.313rem;
+  color: #e8e8e6;
+}
+.new-list,
+.new3 {
+  display: flex;
+  align-items: flex-start;
+}
+.new-list {
+  width: 34.875rem;
+  flex-wrap: wrap;
+  align-content: flex-start;
+  gap: 1.5rem;
+  max-width: 100%;
+  text-align: left;
+  font-size: 1rem;
+  color: #fff;
+  font-family: "Reddit Sans";
+}
+.new3 {
+  width: 16.688rem;
+  flex-direction: column;
+  gap: 1rem;
+}
+.news-markers-icon {
+  align-self: stretch;
+  height: 10.469rem;
+  position: relative;
+  max-width: 100%;
+  overflow: hidden;
+  flex-shrink: 0;
+  object-fit: cover;
+}
+.titletime {
+  align-self: stretch;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--Space-200);
+}
+.capitaland-development-achieve {
+  align-self: stretch;
+  position: relative;
+  line-height: 1.5rem;
+  font-weight: 600;
+  display: -webkit-inline-box;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+.footer,
+.footer-top {
+  align-self: stretch;
+  display: flex;
+}
+.footer {
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 2rem 7.062rem;
+  gap: var(--Space-400);
+  flex-shrink: 0;
+  text-align: left;
+  font-size: 1.125rem;
+  color: #382c25;
+  font-family: "Reddit Sans";
+}
+.footer-top {
+  align-items: center;
+  flex-wrap: wrap;
+  align-content: center;
+  gap: var(--Space-600);
+}
+.logo-1-icon {
+  height: 4.4rem;
+  width: 10rem;
+  position: relative;
+  object-fit: cover;
+}
+.download {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--Space-400);
+  min-width: 15.063rem;
+}
+.appstore-1-icon2,
+.chplay-1-icon2 {
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+  background-color: transparent;
+  height: 2.813rem;
+  width: 7.563rem;
+  position: relative;
+}
+.chplay-1-icon2 {
+  width: 7.5rem;
+}
+.location-parent {
+  align-self: stretch;
+  display: flex;
+  align-items: flex-start;
+  gap: var(--Space-600);
+}
+.location,
+.office-locations {
+  display: flex;
+  gap: var(--Space-200);
+}
+.location {
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 22.688rem;
+}
+.office-locations {
+  align-self: stretch;
+  align-items: center;
+}
+.head-office {
+  font-weight: 600;
+}
+.floor-30-tower,
+.head-office {
+  font-family: "Reddit Sans";
+}
+.capitaonecapitalandcom {
+  color: inherit;
+}
+.capitaonecapitalandcom2 {
+  text-decoration: underline;
+}
+.footer-divider {
+  align-self: stretch;
+  height: 0.063rem;
+  position: relative;
+  border-top: 1px solid #cdb9a4;
+  box-sizing: border-box;
+}
+.footer-bottom {
+  width: 71.25rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0;
+  font-size: 0.875rem;
+}
+.footer-links {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 0.25rem;
+}
+.terms {
+  align-self: stretch;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.terms-divider {
+  height: 0.938rem;
+  width: 0.063rem;
+  position: relative;
+  border-right: 1px solid #382c25;
+  box-sizing: border-box;
+}
+.data-privacy-policy {
+  position: relative;
+  line-height: 1.375rem;
+  font-weight: 600;
+}
+.capitaland-development-vietna {
+  align-self: stretch;
+  position: relative;
+  line-height: 1.375rem;
+}
+.social-icons {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+.boldyoutube-icon {
+  cursor: pointer;
+  border: 0;
+  padding: 0;
+  background-color: transparent;
+  height: 1.5rem;
+  width: 1.5rem;
+  position: relative;
+  border-radius: 3px;
+}
+
+/* Language Dropdown */
+.ngn-ng {
+  position: relative;
+  cursor: pointer;
+  user-select: none;
+}
+.chevron-icon {
+  transition: transform 0.3s ease;
+}
+.chevron-icon.open {
+  transform: rotate(180deg);
+}
+.lang-dropdown {
+  display: none;
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  right: 0;
+  background: #fff;
+  border-radius: var(--Radius-200);
+  box-shadow: var(--Drop-Shadow-500);
+  min-width: 9rem;
+  overflow: hidden;
+  z-index: 100;
+  animation: dropdownFade 0.2s ease;
+}
+.lang-dropdown.open {
+  display: block;
+}
+@keyframes dropdownFade {
+  from { opacity: 0; transform: translateY(-6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.lang-option {
+  padding: 0.625rem 1rem;
+  color: #382c25;
+  font-size: 0.9rem;
+  font-weight: 600;
+  font-family: "Reddit Sans";
+  cursor: pointer;
+  transition: background-color 0.15s;
+  white-space: nowrap;
+}
+.lang-option:hover {
+  background-color: #f3f0ec;
+}
+.lang-option.active {
+  color: #cdb9a4;
+}
+
+/* FAQ Accordion */
+.faq-content {
+  display: none;
+  overflow: hidden;
+}
+.faq-content.open {
+  display: block;
+}
+.faq-toggle {
+  cursor: pointer;
+}
+.faq-icon {
+  transition: transform 0.3s ease;
+  flex-shrink: 0;
+}
+
+/* Slider card-list padding for buttons */
+.card-list {
+  padding: 0 3rem;
+}
+
+@media screen and (max-width: 1300px) {
+  .header {
+    padding-left: 3.5rem;
+    padding-right: 3.5rem;
+    box-sizing: border-box;
+  }
+  .inner-navigation-parent {
+    height: auto;
+    padding-bottom: 9.375rem;
+    box-sizing: border-box;
+  }
+  .capitaone-loyalty-membership {
+    padding-left: 3.5rem;
+    padding-right: 3.5rem;
+    box-sizing: border-box;
+  }
+  .container2 {
+    flex-wrap: wrap;
+  }
+  .content {
+    flex: 1;
+    padding-right: 0;
+    box-sizing: border-box;
+  }
+  .img {
+    flex: 1;
+  }
+  .discount-info-parent {
+    flex-wrap: wrap;
+  }
+  .membership-tiers-privileges-wrapper {
+    height: auto;
+  }
+  .card,
+  .location-parent,
+  .new-content,
+  .title-button {
+    flex-wrap: wrap;
+  }
+}
+@media screen and (max-width: 1125px) {
+  .container {
+    gap: 4.188rem;
+  }
+  .menu {
+    display: none;
+  }
+  .inner-navigation-parent {
+    padding-bottom: 6.063rem;
+    box-sizing: border-box;
+  }
+  .content {
+    min-width: 100%;
+  }
+  .card {
+    justify-content: center;
+    grid-template-columns: repeat(2, minmax(273px, 473px));
+  }
+}
+@media screen and (max-width: 800px) {
+  .home {
+    gap: 15.625rem;
+  }
+  .header {
+    gap: 1.563rem;
+    padding-left: 1.75rem;
+    padding-right: 1.75rem;
+    box-sizing: border-box;
+  }
+  .container {
+    gap: 2.125rem;
+  }
+  .inner-navigation-parent {
+    padding-bottom: 3.938rem;
+    box-sizing: border-box;
+  }
+  .inner-navigation {
+    padding-left: 20rem;
+    padding-right: 20rem;
+    box-sizing: border-box;
+  }
+  .capitaone-loyalty-membership {
+    padding-left: 1.75rem;
+    padding-right: 1.75rem;
+    box-sizing: border-box;
+  }
+  .capitaone-loyalty-membership2 {
+    font-size: 1.625rem;
+    line-height: 2.313rem;
+  }
+  .img {
+    flex-wrap: wrap;
+    min-width: 100%;
+  }
+  .asset-24x-1,
+  .asset-24x-3-parent {
+    flex: 1;
+  }
+  .premium-membership-privileges {
+    gap: 2.5rem;
+    padding-left: 3.5rem;
+    padding-right: 3.5rem;
+    box-sizing: border-box;
+  }
+  .slider-card {
+    gap: 1rem;
+    padding: 1.625rem 3.5rem 1.938rem;
+    box-sizing: border-box;
+  }
+  .membership-tiers2 {
+    font-size: 1.625rem;
+    line-height: 2.313rem;
+    min-width: 100%;
+  }
+  .registration-container {
+    gap: 1rem;
+    padding-left: 3.5rem;
+    padding-right: 3.5rem;
+    padding-bottom: 1.938rem;
+    box-sizing: border-box;
+  }
+  .frame-container {
+    flex-wrap: wrap;
+    gap: 1.25rem;
+  }
+  .frequently-asked-questions,
+  .new {
+    gap: 1rem;
+  }
+  .new {
+    padding: 1.625rem 3.5rem 2.625rem;
+    box-sizing: border-box;
+  }
+  .news2 {
+    font-size: 1.625rem;
+    line-height: 2.313rem;
+  }
+  .footer {
+    padding-left: 3.5rem;
+    padding-right: 3.5rem;
+    box-sizing: border-box;
+  }
+  .location {
+    min-width: 100%;
+  }
+}
+@media screen and (max-width: 450px) {
+  .home {
+    gap: 7.813rem;
+  }
+  .container {
+    gap: 1.063rem;
+  }
+  .inner-navigation {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+    box-sizing: border-box;
+  }
+  .capitaone-loyalty-membership {
+    padding-top: 1.938rem;
+    padding-bottom: 1.938rem;
+    box-sizing: border-box;
+  }
+  .capitaone-loyalty-membership2 {
+    font-size: 1.188rem;
+    line-height: 1.75rem;
+  }
+  .built-on-trust-parent {
+    flex-wrap: wrap;
+  }
+  .premium-membership-privileges {
+    gap: 1.25rem;
+    padding-bottom: 1.938rem;
+  }
+  .premium-membership-privileges,
+  .slider-card {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+    box-sizing: border-box;
+  }
+  .membership-tiers2 {
+    font-size: 1.188rem;
+    line-height: 1.75rem;
+  }
+  .card {
+    grid-template-columns: minmax(273px, 1fr);
+  }
+  .new,
+  .registration-container {
+    padding-left: 1.25rem;
+    padding-right: 1.25rem;
+    box-sizing: border-box;
+  }
+  .news2 {
+    font-size: 1.188rem;
+    line-height: 1.75rem;
+  }
+  .footer {
+    padding: 1.313rem 1.25rem;
+    box-sizing: border-box;
+  }
+  .download,
+  .terms {
+    flex-wrap: wrap;
+  }
+  .terms-divider {
+    width: 100%;
+    height: 0.063rem;
+  }
+  .social-icons {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
